@@ -188,7 +188,7 @@ export default async function GithubPage() {
             {/* The calendar reads the current date, so it renders at request time */}
             <Suspense fallback={<div className={styles.calendarFallback} />}>
               <GitHubCalendar
-                username={username}
+                username={username ?? ''}
                 hideColorLegend
                 hideMonthLabels
                 colorScheme="dark"
